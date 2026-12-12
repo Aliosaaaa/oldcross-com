@@ -30,7 +30,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='e-transitions-css' href='https://oldcross.com/wp-content/plugins/elementor-pro/assets/css/conditionals/transitions.min.css?ver=3.33.2' media='all' />
 <link rel='stylesheet' id='widget-google_maps-css' href='https://oldcross.com/wp-content/plugins/elementor/assets/css/widget-google_maps.min.css?ver=4.2.3' media='all' />
 <link rel='stylesheet' id='widget-form-css' href='https://oldcross.com/wp-content/plugins/elementor-pro/assets/css/widget-form.min.css?ver=3.33.2' media='all' />
-<link rel='stylesheet' id='elementor-gf-poppins-css' href='https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
 <script id="jquery-core-js" src="https://oldcross.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
 <script id="jquery-migrate-js" src="https://oldcross.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
 <link rel="canonical" href="https://oldcross.com/contact/" />
@@ -92,7 +91,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 window.addEventListener("resize",u);window.addEventListener("orientationchange",u);window.addEventListener("load",function(){u();setTimeout(u,800)});u()})();
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&#038;family=Oswald:wght@200..700&#038;family=Barlow:wght@400;500;600;700&#038;display=swap" rel="stylesheet">
+<link href="/wp-content/oc-fonts/fonts.css?v=20261212" rel="stylesheet">
 <style>
 /* Old Cross - pagina contatti 2026 - generato da build-wp.py */
 
@@ -515,7 +514,12 @@ window.addEventListener("resize",u);window.addEventListener("orientationchange",
       <div class="btnrow"><a class="btn wa" href="https://wa.me/393339248355" target="_blank" rel="noopener">✆ Scrivici su WhatsApp</a><a class="btn ghost" href="mailto:ask@oldcross.com">Invia email</a></div>
     </div>
     <div class="cbox"><h3>Dove siamo</h3>
-      <div class="map-embed"><iframe title="Mappa Old Cross — Uzzano (PT)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Via%20Ferruccio%20Parri%2079%2Fd%2C%2051010%20Uzzano%20PT&#038;z=15&#038;output=embed"></iframe></div>
+      <div class="map-embed" id="oc-mappa" style="line-height:1.5;padding:26px 20px;text-align:center;background:#f4f4f4">
+        <p style="margin:0 0 14px"><b>Via Ferruccio Parri 79/d, 51010 Uzzano (PT)</b></p>
+        <div class="btnrow" style="justify-content:center"><button type="button" class="btn" id="oc-mappa-btn" style="cursor:pointer">Mostra la mappa</button><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&#038;query=Via%20Ferruccio%20Parri%2079%2Fd%2C%2051010%20Uzzano%20PT" target="_blank" rel="noopener">Apri in Google Maps</a></div>
+        <p class="muted" style="margin:14px 0 0;font-size:13px">La mappa &egrave; un servizio di Google: si carica solo se la chiedi tu. <a href="/privacy/" style="text-decoration:underline">Privacy</a></p>
+      </div>
+      <script>document.getElementById('oc-mappa-btn').addEventListener('click',function(){var b=document.getElementById('oc-mappa');b.style.padding='0';b.style.lineHeight='0';b.innerHTML='<iframe title="Mappa Old Cross — Uzzano (PT)" referrerpolicy="no-referrer" src="https://maps.google.com/maps?q=Via%20Ferruccio%20Parri%2079%2Fd%2C%2051010%20Uzzano%20PT&z=15&output=embed"></iframe>';});</script>
       <p class="muted" style="margin-top:16px">Via Ferruccio Parri 79/d, 51010 Uzzano (PT). Lavoriamo con molti clienti anche esteri: spediamo in Italia e all&#8217;estero. Presenti alle principali mostre scambio.</p></div>
   </div>
 </div></section></div>
@@ -527,7 +531,7 @@ window.addEventListener("resize",u);window.addEventListener("orientationchange",
     <div><h4>Contatti</h4><p class="co">Via Ferruccio Parri 79/d<br>51010 Uzzano (PT)<br><a href="mailto:ask@oldcross.com">ask@oldcross.com</a></p></div>
   </div>
   <div class="tricolore"></div>
-  <div class="wrap bottom"><span>© 2026 Old Cross — Tutti i diritti riservati</span><span>Sito realizzato da AI Osha</span></div>
+  <div class="wrap bottom"><span>© 2026 Old Cross — Tutti i diritti riservati · <a href="/privacy/" style="display:inline;font-size:inherit;text-decoration:underline">Privacy</a></span><span>Sito realizzato da AI Osha</span></div>
 </footer>
 </div>
 
